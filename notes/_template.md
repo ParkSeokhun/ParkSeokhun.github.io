@@ -36,3 +36,9 @@ x = np.random.randn(100)
 그림은 `images/notes/` 폴더에 넣고 이렇게 씁니다.
 
 `![설명](images/notes/파일이름.png)`
+
+인용은 본문에 [Park et al., 2025](#ref-tpnn)처럼 쓰고, 글 끝에 참고문헌을 답니다.
+
+## References
+
+- <span id="ref-tpnn"></span>Park, S., Kong, I., Choi, Y., Park, C., & Kim, Y. (2025). Tensor Product Neural Networks for Functional ANOVA Model. *ICML 2025*. [arXiv:2502.15215](https://arxiv.org/abs/2502.15215)
