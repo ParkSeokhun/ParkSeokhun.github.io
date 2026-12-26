@@ -4,8 +4,7 @@ Static site (plain HTML, CSS and a little JavaScript) served by GitHub Pages.
 
 | page | file |
 |---|---|
-| Home | `index.html` |
-| News | `news.html` |
+| Home (intro and news) | `index.html` |
 | Publications | `publications.html` |
 | Experience | `experience.html` |
 | Awards | `awards.html` |
