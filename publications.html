@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publications · Seokhun Park</title>
+  <meta name="description" content="Papers and preprints by Seokhun Park, with code.">
+  <meta property="og:title" content="Publications · Seokhun Park">
+  <meta property="og:description" content="Papers and preprints by Seokhun Park, with code.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://parkseokhun.github.io/images/profile.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <nav class="wrap nav">
+    <a class="brand" href="./">Seokhun Park</a>
+    <div class="links">
+      <a href="news.html">News</a>
+      <a href="publications.html" aria-current="page">Publications</a>
+      <a href="experience.html">Experience</a>
+      <a href="awards.html">Awards</a>
+      <a href="notes.html">Notes</a>
+    </div>
+  </nav>
+</header>
+
+<main class="wrap">
+
+  <section id="publications">
+    <h1 class="page-title">Publications</h1>
+    <p class="note">* equal contribution</p>
+
+    <h3>Conference &amp; Journal</h3>
+
+    <article class="pub">
+      <img class="thumb" src="images/pubs/htaf.jpg" alt="Overview of implicit concept bottleneck models" loading="lazy">
+      <div class="body">
+        <span class="venue">NeurIPS 2026</span>
+        <h4>A Composite Activation Function for Learning Stable Binary Representations</h4>
+        <p class="authors"><b>Seokhun Park</b>, Choeun Kim, Kwanho Lee, Sehyun Park, Insung Kong, Yongdai Kim</p>
+        <p class="tldr">A heavy-tailed activation that learns binary representations without vanishing gradients, applied to SNN/BNN/LLM quantization and to implicit concept bottleneck models.</p>
+        <div class="btns"><a href="https://arxiv.org/abs/2605.11558">arXiv</a><a href="https://github.com/ParkSeokhun/A-Composite-Activation-Function-for-Learning-Stable-Binary-Representations">Code</a></div>
+      </div>
+    </article>
+
+    <article class="pub">
+      <img class="thumb" src="images/pubs/bnn.jpg" alt="Each tensor product subnetwork uses a subset of the inputs" loading="lazy">
+      <div class="body">
+        <span class="venue">ICLR 2026</span>
+        <h4>Bayesian Neural Networks for Functional ANOVA Model</h4>
+        <p class="authors"><b>Seokhun Park*</b>, Choeun Kim*, Jihu Lee, Yunseop Shin, Insung Kong, Yongdai Kim</p>
+        <p class="tldr">Learns the architecture itself with a Bayesian prior, so that high-order interactions can be estimated, with posterior concentration guarantees.</p>
+        <div class="btns"><a href="https://arxiv.org/abs/2510.00545">arXiv</a><a href="https://github.com/ParkSeokhun/Bayesian-TPNN">Code</a></div>
+      </div>
+    </article>
+
+    <article class="pub">
+      <img class="thumb" src="images/pubs/tpnn.jpg" alt="Estimated components are the same across five training runs" loading="lazy">
+      <div class="body">
+        <span class="venue">ICML 2025</span>
+        <h4>Tensor Product Neural Networks for Functional ANOVA Model</h4>
+        <p class="authors"><b>Seokhun Park</b>, Insung Kong, Yongchan Choi, Chanmoo Park, Yongdai Kim</p>
+        <p class="tldr">An interpretable network whose functional ANOVA components are identifiable, so explanations stay consistent across training runs.</p>
+        <div class="btns"><a href="https://arxiv.org/abs/2502.15215">arXiv</a><a href="https://github.com/ParkSeokhun/ANOVA-TPNN">Code</a></div>
+      </div>
+    </article>
+
+    <article class="pub">
+      <div class="thumb tile t-gray"><span>Meta-<br>ANOVA</span></div>
+      <div class="body">
+        <span class="venue">JKSS 2025</span>
+        <h4>Meta-ANOVA: Screening Interactions for Interpretable Machine Learning</h4>
+        <p class="authors">Yongchan Choi*, <b>Seokhun Park*</b>, Chanmoo Park*, Dongha Kim, Yongdai Kim &middot; <i>Journal of the Korean Statistical Society</i></p>
+        <p class="tldr">Screens the important high-order interactions of any black-box model, with a correctness guarantee, across tabular, image and text data.</p>
+        <div class="btns"><a href="https://arxiv.org/abs/2408.00973">arXiv</a></div>
+      </div>
+    </article>
+
+    <h3>Preprints</h3>
+
+    <article class="pub">
+      <img class="thumb" src="images/pubs/swlm.jpg" alt="SW-LM codebook levels compared with a uniform grid" loading="lazy">
+      <div class="body">
+        <span class="venue soft">Preprint</span>
+        <h4>Scale-Weighted Lloyd–Max Activation Codebooks for Low-Bit LLM Quantization</h4>
+        <p class="authors"><b>Seokhun Park</b></p>
+        <p class="tldr">Per-token activation error equals a scale-weighted Lloyd–Max objective; the resulting codebooks improve QuaRot on LLMs up to 14B, most at 3-bit.</p>
+        <div class="btns"><a href="https://arxiv.org/abs/2612.18502">arXiv</a><a href="https://github.com/ParkSeokhun/SWLM">Code</a></div>
+      </div>
+    </article>
+
+    <article class="pub">
+      <img class="thumb" src="images/pubs/lccbm.jpg" alt="Concepts are dependent until the latent class is known" loading="lazy">
+      <div class="body">
+        <span class="venue soft">Preprint</span>
+        <h4>Latent Class Concept Bottleneck Models</h4>
+        <p class="authors"><b>Seokhun Park</b></p>
+        <p class="tldr">Models concept dependence with a latent class mixture, so an intervention on one concept updates the rest by exact Bayesian conditioning.</p>
+        <div class="btns"><a href="https://arxiv.org/abs/2611.36090">arXiv</a><a href="https://github.com/ParkSeokhun/LC-CBM">Code</a></div>
+      </div>
+    </article>
+
+    <article class="pub">
+      <div class="thumb tile t-amber"><span>ANOVA-<br>BART</span></div>
+      <div class="body">
+        <span class="venue soft">Preprint</span>
+        <h4>Bayesian Additive Regression Trees for Functional ANOVA Model</h4>
+        <p class="authors"><b>Seokhun Park</b>, Insung Kong, Yongdai Kim</p>
+        <p class="tldr">BART that decomposes predictions into main effects and interactions, with near minimax-optimal posterior rates for every component.</p>
+        <div class="btns"><a href="https://arxiv.org/abs/2509.03317">arXiv</a><a href="https://github.com/ParkSeokhun/ANOVA-BART">Code</a></div>
+      </div>
+    </article>
+
+    <article class="pub">
+      <img class="thumb" src="images/pubs/scan.jpg" alt="SCAN architecture: subnetworks select features through softmax weights" loading="lazy">
+      <div class="body">
+        <span class="venue soft">Preprint</span>
+        <h4>SCAN: Neural Additive Networks for Scalable High-Order Component Selection and Estimation</h4>
+        <p class="authors"><b>Seokhun Park</b>, Kunwoong Kim, Yongdai Kim</p>
+        <p class="tldr">Each subnetwork selects its own set of features through a tempered softmax, so high-order components are found without enumerating them.</p>
+        <div class="btns"><a href="https://arxiv.org/abs/2611.30452">arXiv</a><a href="https://github.com/ParkSeokhun/SCAN">Code</a></div>
+      </div>
+    </article>
+
+    <article class="pub">
+      <img class="thumb" src="images/pubs/bstpnn.jpg" alt="Estimated main effects and interaction match the truth" loading="lazy">
+      <div class="body">
+        <span class="venue soft">Preprint</span>
+        <h4>Bayesian Smooth Tensor Product Neural Networks for Functional ANOVA Model</h4>
+        <p class="authors"><b>Seokhun Park</b>, Yongdai Kim</p>
+        <p class="tldr">A smooth, fully Bayesian TPNN with MCMC moves over components, recovering main effects and interactions with uncertainty.</p>
+        <div class="btns"><a href="https://github.com/ParkSeokhun/Bayesian-SPNN">Code</a></div>
+      </div>
+    </article>
+  </section>
+
+</main>
+
+<footer class="wrap foot">
+  © 2026 Seokhun Park · Last updated December 2026
+</footer>
+<dialog id="lightbox" aria-label="Enlarged figure">
+  <img alt="">
+  <p class="lb-cap"></p>
+</dialog>
+<script>
+  const lb = document.getElementById('lightbox');
+  const lbImg = lb.querySelector('img');
+  const lbCap = lb.querySelector('.lb-cap');
+  document.querySelectorAll('img.thumb').forEach(img => {
+    img.tabIndex = 0;
+    img.setAttribute('role', 'button');
+    const open = () => {
+      lbImg.src = img.src;
+      lbImg.alt = img.alt;
+      lbCap.textContent = img.closest('.pub').querySelector('h4').textContent;
+      lb.showModal();
+    };
+    img.addEventListener('click', open);
+    img.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+  });
+  lb.addEventListener('click', () => lb.close());
+</script>
+
+</body>
+</html>
